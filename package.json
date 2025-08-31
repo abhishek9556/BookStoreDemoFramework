@@ -1,0 +1,22 @@
+{
+  "name": "bookstore-api-tests",
+  "version": "1.0.0",
+  "description": "API automation framework for testing a bookstore API",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:dev": "NODE_ENV=development playwright test",
+    "test:staging": "NODE_ENV=staging playwright test",
+    "test:prod": "NODE_ENV=production playwright test"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.51.0",
+    "typescript": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^16.0.0"
+  },
+  
+  "author": "Abhishek",
+  "license": "MIT"
+}

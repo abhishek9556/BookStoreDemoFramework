@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# Playwright test reports
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# VSCode settings
+.vscode/
+
+# Environment files (if any)
+.env
